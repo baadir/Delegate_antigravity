@@ -1,0 +1,4 @@
+interface:
+  display_name: "Delegate to Antigravity"
+  short_description: "Delegate bounded subtasks to Google agents"
+  default_prompt: "Use $delegate-to-antigravity to delegate bounded sidecar work to Gemini or Antigravity CLI and integrate the result."

@@ -1,0 +1,5 @@
+delegate-to-antigravity/artifacts/
+*.tmp
+tmp-*-prompt.md
+.DS_Store
+Thumbs.db
